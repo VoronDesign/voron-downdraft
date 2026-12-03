@@ -13,3 +13,7 @@
 - Updated the CAD
 
 - Added a CHANGELOG
+
+### 2026-12-03
+
+- Fixed PCB and Chain mounts specifically for the G2SA extruder
