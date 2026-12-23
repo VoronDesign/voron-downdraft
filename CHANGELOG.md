@@ -17,3 +17,7 @@
 ### 2026-12-03
 
 - Fixed PCB and Chain mounts specifically for the G2SA extruder
+
+### 2026-12-23
+
+- Modified the Crossbow cutter mount so that the extruder specific PCB PUG mounts can be raised and used with 3 point mounting
