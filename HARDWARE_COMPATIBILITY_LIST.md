@@ -21,6 +21,8 @@ fan placement, the text in brackets is the name on the Hotend Mount:
 
 #### Front Mount Middle:
 
+- Amplify Volcano (AMP.V)
+
 - Dragon Ace (D.ACE)
 
 - Dragon Volcano (RAPID)
@@ -32,6 +34,8 @@ fan placement, the text in brackets is the name on the Hotend Mount:
 - Revo Voron Volcano (R.VOL)
 
 #### Front Mount Low:
+
+- Amplify Revo (AMP.R)
 
 - Dragon SF/HF (DRGN)
 
