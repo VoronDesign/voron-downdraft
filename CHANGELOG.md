@@ -21,3 +21,7 @@
 ### 2026-12-23
 
 - Modified the Crossbow cutter mount so that the extruder specific PCB PUG mounts can be raised and used with 3 point mounting
+
+### 2026-12-28
+
+- Reinstated the previous Crossbow cutter and renamed the newer one, so that both are available
